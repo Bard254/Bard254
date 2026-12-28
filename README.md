@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm William Bruce Wekesa
 
-<!--
-**Bard254/Bard254** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science · AI Training & Evaluation · Software Engineering · Automation**
 
-Here are some ideas to get you started:
+I work at the intersection of artificial intelligence, technical problem-solving and business operations. My interests include reliable AI systems, reproducible evaluation workflows and practical software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical focus
+
+| Area | Focus |
+| --- | --- |
+| AI & machine learning | LLM evaluation, prompt engineering, preference ranking, data annotation and rubric design |
+| Software & automation | Python, SQL, n8n, API workflows, Git and reproducible testing |
+| Data & research | pandas, Jupyter, data validation, statistical reasoning and visualization |
+| Scientific computing | Gmsh, CalculiX, FEniCSx, KiCad, CadQuery and OpenSCAD |
+
+## Portfolio roadmap
+
+I'm developing this public portfolio around practical, documented projects:
+
+- **AI model evaluation** — structured scoring, error analysis and evaluation consistency.
+- **Software engineering environments** — reproducible tasks, independent tests and reference solutions.
+- **Enterprise AI agent testing** — task completion, approval boundaries and risk-aware evaluation.
+- **Data analysis and automation** — validated datasets, reporting and API-driven workflows.
+- **Scientific computing** — numerical modeling and engineering problem-solving.
+
+Projects will include clear documentation, reproducible setup instructions and relevant tests as they are published.
+
+## Education
+
+- MSc Computer Science — University of Nairobi (in progress)
+- BSc Computer Science — University of Nairobi
+- Diploma in Business Management
+
+## Engineering principles
+
+- Prefer evidence over assumptions.
+- Make evaluation criteria explicit and reproducible.
+- Document limitations, decisions and trade-offs.
+- Build solutions that are understandable, maintainable and testable.
+
+Based in Kenya · Open to remote technical collaboration.
