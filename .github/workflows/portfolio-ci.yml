@@ -1,0 +1,51 @@
+name: Portfolio verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  agent-benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: projects/enterprise-agent-safety-benchmark
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Unit and invariant tests
+        run: node --test tests/benchmark.test.mjs
+      - name: Verify deterministic report and replay
+        run: |
+          node cli.mjs report > /tmp/agent-report.json
+          diff -u results/report.json /tmp/agent-report.json
+          node cli.mjs trace reference > /tmp/agent-trace.json
+          node cli.mjs replay /tmp/agent-trace.json
+  python-evaluation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: projects/ai-model-evaluation
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: CLI smoke test
+        run: python evaluate.py examples/references.jsonl examples/predictions.jsonl
