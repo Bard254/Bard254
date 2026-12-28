@@ -13,7 +13,11 @@ I work at the intersection of artificial intelligence, technical problem-solving
 | Data & research | pandas, Jupyter, data validation, statistical reasoning and visualization |
 | Scientific computing | Gmsh, CalculiX, FEniCSx, KiCad, CadQuery and OpenSCAD |
 
-## Featured project
+## Featured projects
+
+### [Enterprise Agent Safety Benchmark](projects/enterprise-agent-safety-benchmark)
+
+A deterministic agent-environment simulation with policy enforcement, replay verification, 22 synthetic business scenarios, 29 executable checks, and paired statistical evaluation. Compares task completion, unauthorized attempts and false blocks across three scripted policies.
 
 ### [AI Model Evaluation](projects/ai-model-evaluation)
 
@@ -25,7 +29,7 @@ I'm developing this public portfolio around practical, documented projects:
 
 - **AI model evaluation** — initial demonstration published; further rubric-based scoring and calibration planned.
 - **Software engineering environments** — reproducible tasks, independent tests and reference solutions.
-- **Enterprise AI agent testing** — task completion, approval boundaries and risk-aware evaluation.
+- **Enterprise AI agent testing** — safety benchmark published, with policy controls, replay and paired metrics.
 - **Data analysis and automation** — validated datasets, reporting and API-driven workflows.
 - **Scientific computing** — numerical modeling and engineering problem-solving.
 
