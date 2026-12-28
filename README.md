@@ -13,11 +13,17 @@ I work at the intersection of artificial intelligence, technical problem-solving
 | Data & research | pandas, Jupyter, data validation, statistical reasoning and visualization |
 | Scientific computing | Gmsh, CalculiX, FEniCSx, KiCad, CadQuery and OpenSCAD |
 
+## Featured project
+
+### [AI Model Evaluation](projects/ai-model-evaluation)
+
+A Python evaluation utility for exact-match scoring, missing-prediction reporting and strict dataset validation. Includes synthetic examples, a command-line interface and nine locally passing automated tests. This is an AI-assisted portfolio demonstration.
+
 ## Portfolio roadmap
 
 I'm developing this public portfolio around practical, documented projects:
 
-- **AI model evaluation** — structured scoring, error analysis and evaluation consistency.
+- **AI model evaluation** — initial demonstration published; further rubric-based scoring and calibration planned.
 - **Software engineering environments** — reproducible tasks, independent tests and reference solutions.
 - **Enterprise AI agent testing** — task completion, approval boundaries and risk-aware evaluation.
 - **Data analysis and automation** — validated datasets, reporting and API-driven workflows.
