@@ -49,3 +49,28 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: CLI smoke test
         run: python evaluate.py examples/references.jsonl examples/predictions.jsonl
+
+  durable-workflow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: projects/durable-workflow-lab
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Unit and integration tests
+        run: python -m unittest discover -s tests -v
+      - name: Reference fault scenarios
+        run: python evaluate.py --candidate reference
+      - name: Defective candidate must fail
+        run: |
+          set +e
+          python evaluate.py --candidate defective
+          status=$?
+          set -e
+          test "$status" -eq 1
